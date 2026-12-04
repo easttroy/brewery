@@ -49,4 +49,5 @@ jobs:
           # -v: verbose
           # -z: compress file data during the transfer
           # --delete: delete extraneous files from destination dirs
-          rsync -avz --delete ./out/ ${{ secrets.LINODE_USER }}@${{ secrets.LINODE_HOST }}:${{ secrets.LINODE_PATH }}
+          # --exclude='/.well-known/': preserve server-managed Let's Encrypt ACME directory
+          rsync -avz --delete --exclude='/.well-known/' ./out/ ${{ secrets.LINODE_USER }}@${{ secrets.LINODE_HOST }}:${{ secrets.LINODE_PATH }}
