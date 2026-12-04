@@ -1,16 +1,42 @@
 [
   {
-    "id": "black-out-wednesday-2026-11-25",
-    "name": "Black Out Wednesday",
-    "url": "https://www.facebook.com/ETBrew",
-    "ctaLabel": "View on Facebook",
-    "date": "Wed, Nov 25",
-    "startDate": "2026-11-25",
-    "description": "Kick off the Thanksgiving holiday with us in the taproom! Enjoy $3.50 16oz draft beers, $6.00 glasses of wine, $6.00 premium cocktails, $3.00 shots, and more specials all evening.",
+    "id": "east-troy-lights-santa-stop-2026-12-19",
+    "name": "East Troy Lights Community Night & Santa Stop",
+    "url": "https://easttroylights.com",
+    "ctaLabel": "East Troy Lights Info",
+    "date": "Sat, Dec 19 - 5:00pm",
+    "startDate": "2026-12-19",
+    "description": "East Troy Lights shines nightly on the Village Square from Dec 5 through Dec 31. Stop into the taproom during Community Night (5:00pm - 8:00pm) for a visit from Santa (7:30pm - 7:45pm) and interactive Candy Cane Adventure wands.",
     "isCanceled": false,
     "isPast": false,
     "manual": true,
-    "image": "/images/events/black-out-wednesday-2026-11-25.jpg"
+    "image": null
+  },
+  {
+    "id": "chad-hell-live-music-2026-12-19",
+    "name": "Live Music: Chad Hell",
+    "url": "https://chadhellmusic.com",
+    "ctaLabel": "Artist Info",
+    "date": "Sat, Dec 19 - 6:00pm",
+    "startDate": "2026-12-19",
+    "description": "Join us in the taproom for live acoustic music with Chad Hell from 6:00pm to 9:00pm alongside our scratch kitchen menu and house-brewed beers.",
+    "isCanceled": false,
+    "isPast": false,
+    "manual": true,
+    "image": null
+  },
+  {
+    "id": "paint-n-sip-tree-of-life-2027-01-06",
+    "name": "Paint n' Sip East Troy: Tree of Life",
+    "url": "https://www.eventbrite.com/e/tree-of-life-paint-n-sip-tickets-2004390569149",
+    "ctaLabel": "Get Tickets ($25-$30)",
+    "date": "Wed, Jan 6 - 6:00pm",
+    "startDate": "2027-01-06",
+    "description": "Hosted by Phoenix Sis Paint N Sip at East Troy Brewery. Limited spots available. Ticket price includes the guided painting lesson, all supplies, plus one drink (beer, wine, cocktail, or non-alcoholic beverage).",
+    "isCanceled": false,
+    "isPast": false,
+    "manual": true,
+    "image": "/images/events/paint-n-sip-tree-of-life.jpg"
   },
   {
     "id": "paint-n-sip-let-it-snow-2026-12-02",
@@ -21,9 +47,22 @@
     "startDate": "2026-12-02",
     "description": "Hosted by Phoenix Sis Paint N Sip at East Troy Brewery. Limited spots available. Ticket price includes the guided painting lesson, all supplies, plus one drink (beer, wine, cocktail, or non-alcoholic beverage).",
     "isCanceled": false,
-    "isPast": false,
+    "isPast": true,
     "manual": true,
     "image": "/images/events/paint-n-sip-let-it-snow.jpg"
+  },
+  {
+    "id": "black-out-wednesday-2026-11-25",
+    "name": "Black Out Wednesday",
+    "url": "https://www.facebook.com/ETBrew",
+    "ctaLabel": "View on Facebook",
+    "date": "Wed, Nov 25",
+    "startDate": "2026-11-25",
+    "description": "Kick off the Thanksgiving holiday with us in the taproom! Enjoy $3.50 16oz draft beers, $6.00 glasses of wine, $6.00 premium cocktails, $3.00 shots, and more specials all evening.",
+    "isCanceled": false,
+    "isPast": true,
+    "manual": true,
+    "image": "/images/events/black-out-wednesday-2026-11-25.jpg"
   },
   {
     "id": "brewers-game-2026-10-14",
