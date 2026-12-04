@@ -16,6 +16,7 @@ const openSans = Open_Sans({
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileNav from "@/components/MobileNav";
+import Snowfall from "@/components/Snowfall";
 
 export const viewport: Viewport = {
 	width: "device-width",
@@ -147,6 +148,7 @@ export default function RootLayout({
 				<main className="flex-grow">{children}</main>
 				<Footer />
 				<MobileNav />
+				<Snowfall />
 			</body>
 		</html>
 	);
