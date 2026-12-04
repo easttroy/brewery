@@ -157,11 +157,6 @@ export default function Footer() {
 								Bar: 11:30am - 9:00pm &middot; Kitchen: 11:30am
 								- 8:00pm
 							</span>
-							{holidayNote && (
-								<span className="text-etbrew-gold-bright mt-0.5 block text-xs font-semibold">
-									{holidayNote}
-								</span>
-							)}
 						</li>
 						<li>
 							<span className="block font-bold text-stone-200">

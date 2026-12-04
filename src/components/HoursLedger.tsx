@@ -26,16 +26,9 @@ const SCHEDULE: HoursRow[] = [
 		closed: true,
 	},
 	{
-		id: "wed",
-		label: "Wednesday",
-		days: [3],
-		barHours: "11:30am - 9:00pm",
-		foodHours: "11:30am - 8:00pm",
-	},
-	{
-		id: "thu",
-		label: "Thursday",
-		days: [4],
+		id: "wed-thu",
+		label: "Wednesday & Thursday",
+		days: [3, 4],
 		barHours: "11:30am - 9:00pm",
 		foodHours: "11:30am - 8:00pm",
 	},
@@ -107,7 +100,7 @@ export default function HoursLedger({
 				</div>
 			)}
 
-			{/* Thanksgiving Holiday Closure Notice */}
+			{/* Holiday Hours Notice */}
 			{holidayBannerText && (
 				<div className="border-etbrew-gold/40 mb-5 rounded-xs border bg-amber-50/70 px-4 py-2.5 text-center text-xs font-bold tracking-wider text-stone-800 uppercase">
 					{holidayBannerText}
@@ -130,8 +123,6 @@ export default function HoursLedger({
 				{SCHEDULE.map((row) => {
 					const isToday =
 						currentDay !== null && row.days.includes(currentDay);
-					const isThanksgivingRow =
-						row.id === "thu" && Boolean(holidayBannerText);
 
 					return (
 						<div
@@ -145,7 +136,7 @@ export default function HoursLedger({
 							<div className="flex items-center gap-2.5">
 								<h4
 									className={`font-sans text-sm font-bold tracking-wider uppercase ${
-										row.closed || isThanksgivingRow
+										row.closed
 											? "text-stone-400"
 											: isToday
 												? "text-stone-900"
@@ -162,17 +153,7 @@ export default function HoursLedger({
 							</div>
 
 							<div className="text-sm sm:text-right sm:text-base">
-								{isThanksgivingRow ? (
-									<div className="space-y-0.5">
-										<p className="text-etbrew-gold font-bold tracking-wide uppercase">
-											{holidayBannerText}
-										</p>
-										<p className="text-xs text-stone-400">
-											Regular hours: Bar 11:30am - 9:00pm
-											&middot; Kitchen 11:30am - 8:00pm
-										</p>
-									</div>
-								) : row.closed ? (
+								{row.closed ? (
 									<span className="font-medium tracking-wider text-stone-400 uppercase italic">
 										Closed
 									</span>
