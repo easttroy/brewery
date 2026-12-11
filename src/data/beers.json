@@ -1,5 +1,49 @@
 [
   {
+    "name": "Blueberry Sour",
+    "url": "https://untappd.com/b/east-troy-brewery-blueberry-sour/7673315",
+    "style": "Sour - Fruited",
+    "abv": "5%",
+    "ibu": "N/A",
+    "description": "",
+    "prices": [
+      {
+        "size": "16oz Draft",
+        "price": "$7.00"
+      },
+      {
+        "size": "Mug Club",
+        "price": "$5.00"
+      },
+      {
+        "size": "32oz Crowler",
+        "price": "$15.00"
+      }
+    ]
+  },
+  {
+    "name": "Blackberry Sour",
+    "url": "https://untappd.com/b/east-troy-brewery-blackberry-sour/7673307",
+    "style": "Sour - Fruited",
+    "abv": "5%",
+    "ibu": "N/A",
+    "description": "",
+    "prices": [
+      {
+        "size": "16oz Draft",
+        "price": "$7.00"
+      },
+      {
+        "size": "Mug Club",
+        "price": "$5.00"
+      },
+      {
+        "size": "32oz Crowler",
+        "price": "$15.00"
+      }
+    ]
+  },
+  {
     "name": "Weiss Guy",
     "url": "https://untappd.com/b/east-troy-brewery-weiss-guy/6823701",
     "style": "Wheat Beer - Hefeweizen",
